@@ -1,0 +1,49 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling with Functions</title>
+    <style>
+        #container {
+            width: 250px;
+            padding: 20px;
+            margin-top: 20px;
+            background-color: lightgrey;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">If you want to enter click👇</div>
+
+    <br>
+
+    <button id="myButton">Click Me</button>
+
+    
+
+    <script>
+        
+        function handleSingleClick() {
+            document.getElementById("container").textContent = "Welcome!";
+        }
+
+        
+        function handleDoubleClick() {
+            document.getElementById("container").style.backgroundColor = "orange";
+        }
+
+        
+        const btn = document.getElementById("myButton");
+        btn.addEventListener("click", handleSingleClick);
+        btn.addEventListener("dblclick", handleDoubleClick);
+    </script>
+
+</body>
+</html>

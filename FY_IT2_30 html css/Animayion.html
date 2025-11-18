@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>Transition, Transform & Animation Demo</title>
+
+<style>
+    body{
+        font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        margin-top: 40px;
+    }
+
+    
+    .box {
+        width: 150px;
+        height: 150px;
+        background: #3498db;
+        border-radius: 10px;
+        transition: 0.4s ease; 
+    }
+
+    .box:hover {
+        transform: scale(1.1);
+        background: #2ecc71;
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+    }
+
+   
+    .ball {
+        width: 80px;
+        height: 80px;
+        background: #e74c3c;
+        border-radius: 50%;
+        animation: bounce 1s infinite alternate;
+    }
+
+    @keyframes bounce {
+        from {
+            transform: translateY(0);
+        }
+        to {
+            transform: translateY(70px);
+        }
+    }
+
+   
+    .rotate {
+        width: 120px;
+        height: 120px;
+        border: 6px solid #44adad;
+        border-top-color: transparent;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+    <h2>Transition + Transform (Hover Effect)</h2>
+    <div class="box"></div>
+
+    <h2>Bouncing Animation</h2>
+    <div class="ball"></div>
+
+    <h2>Rotation Animation (Loader)</h2>
+    <div class="rotate"></div>
+
+</body>
+</html>

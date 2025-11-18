@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <title>Opration using Switch Case </title>
+    </head>
+    <body>
+        <script>
+        
+            var a = prompt("Enter a 1st number: ");
+            var b = prompt("Enter a 2nd number: ");
+            const n = prompt("Enter which operation you want to perform ");
+        
+        switch(n)
+        {
+            case'+':
+            
+            document.write("Addition is: "+(a+b));
+            break;
+
+            case'-':
+            document.write("Subtraction is: "+(a-b));
+            break;
+
+            case'*':
+            document.write("Multiplication is: "+(a*b));
+            break;
+
+            case'/':
+            document.write("Division is: "+(a/b));
+            break;
+
+            default:
+            document.write("Please enter valid operation you want to perform");
+            break;
+        }
+        </script>
+    </body>
+</html>
